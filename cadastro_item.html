@@ -1,0 +1,35 @@
+<!DOCTYPE html><!--falta apenas ligar ao banco de dados-->
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Cadastrar Item</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; padding:30px; }
+.container { background:#fff; padding:20px; border-radius:10px; width:400px; margin:auto; box-shadow:0 0 8px rgba(0,0,0,0.1); }
+input, select { width:100%; padding:8px; margin-top:6px; border:1px solid #ccc; border-radius:5px; }
+button { width:100%; background:#007bff; color:#fff; border:none; padding:10px; margin-top:15px; border-radius:5px; cursor:pointer; }
+button:hover { background:#0056b3; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>Cadastrar Item</h2>
+  <form action="cad_item.php" method="post">
+    <label>Nome do item:</label>
+    <input type="text" name="nome" required>
+    <label>Descrição:</label>
+    <input type="text" name="descricao">
+    <label>Setor:</label>
+    <input type="text" name="setor">
+    <label>Status:</label>
+    <select name="status">
+      <option>Disponível</option>
+      <option>Emprestado</option>
+      <option>Em reparo</option>
+    </select>
+    <button type="submit">Salvar</button>
+  </form>
+  <button type="button" onclick="window.location.href='http://localhost/APS_Tela/Devolver/devolver.html'">Devolver item</button>
+</div>
+</body>
+</html>

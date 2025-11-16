@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; display:flex; align-items:center; justify-content:center; height:100vh; }
+.container { background:#fff; padding:25px; border-radius:10px; width:300px; box-shadow:0 0 8px rgba(0,0,0,0.1); }
+input { width:100%; padding:8px; margin-top:8px; border:1px solid #ccc; border-radius:5px; }
+button { width:100%; background:#007bff; color:#fff; border:none; padding:10px; margin-top:15px; border-radius:5px; cursor:pointer; }
+button:hover { background:#0056b3; }
+a { display:block; text-align:center; margin-top:10px; color:#007bff; text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>Login</h2>
+  <form action="login.php" method="post">
+    <label>ID:</label>
+    <input type="text" name="id" required>
+    <label>Senha:</label>
+    <input type="password" name="senha" required>
+    <button type="submit">Entrar</button>
+    <a href="http://localhost/APS_Tela/ResgateSenha/resgate.html">Esqueci minha senha</a>
+  </form>
+</div>
+</body>
+</html>

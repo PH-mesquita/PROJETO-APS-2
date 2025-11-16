@@ -1,0 +1,24 @@
+<!DOCTYPE html><!--falta apenas ligar ao banco de dados-->
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Recuperar Senha</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; display:flex; align-items:center; justify-content:center; height:100vh; }
+.container { background:#fff; padding:25px; border-radius:10px; width:320px; box-shadow:0 0 8px rgba(0,0,0,0.1); }
+input { width:100%; padding:8px; margin-top:8px; border:1px solid #ccc; border-radius:5px; }
+button { width:100%; background:#007bff; color:#fff; border:none; padding:10px; margin-top:15px; border-radius:5px; cursor:pointer; }
+button:hover { background:#0056b3; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>Recuperar Senha</h2>
+  <form action="recuperar_senha.php" method="post">
+    <label>Digite seu e-mail cadastrado:</label>
+    <input type="email" name="email" required>
+    <button type="submit">Enviar link de recuperação</button>
+  </form>
+</div>
+</body>
+</html>

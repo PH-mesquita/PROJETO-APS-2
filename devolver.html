@@ -1,0 +1,28 @@
+<!DOCTYPE html><!--falta apenas ligar ao banco de dados-->
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Registrar Devolução</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; padding:30px; }
+.container { background:#fff; padding:20px; border-radius:10px; width:400px; margin:auto; box-shadow:0 0 8px rgba(0,0,0,0.1); }
+input, textarea { width:100%; padding:8px; margin-top:6px; border:1px solid #ccc; border-radius:5px; }
+button { width:100%; background:#007bff; color:#fff; border:none; padding:10px; margin-top:15px; border-radius:5px; cursor:pointer; }
+button:hover { background:#0056b3; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>Registrar Devolução</h2>
+  <form action="registrar_devolucao.php" method="post">
+    <label>ID do Empréstimo:</label>
+    <input type="text" name="emprestimo_id" required>
+    <label>Data da Devolução:</label>
+    <input type="date" name="data_devolucao" required>
+    <label>Observações (ex: avarias):</label>
+    <textarea name="observacoes"></textarea>
+    <button type="submit">Confirmar Devolução</button>
+  </form>
+</div>
+</body>
+</html>
